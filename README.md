@@ -5,6 +5,16 @@ A website for MMU students to learn about recycling and e-waste, and to sell, ex
 **Live site:** https://YOUR-USERNAME.github.io/e-cycle-mmu/ (replace with the real link)
 **Deadline:** 25 December 2026. Code freeze: 22 December.
 
+## New here? Where do I write my code?
+
+1. Open **your** page (see the table below) in VS Code.
+2. Find **`▼▼▼ YOUR WORK STARTS HERE ▼▼▼`** and write your name next to "Page owner".
+3. Build your page between **START** and **`▲▲▲ YOUR WORK ENDS HERE ▲▲▲`**. Leave everything marked **DO NOT EDIT** alone.
+4. Styles go in `css/style.css`, in **your page's section** at the bottom. Start every rule with your page's class, e.g. `.page-flea-market h2 { ... }`.
+5. Pictures go in `images/`, scripts in `js/`.
+
+Not sure? Ask the testing & integration developer before editing a shared part.
+
 ## Who owns what
 
 | Page / area | File | Owner |

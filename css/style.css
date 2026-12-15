@@ -1,4 +1,4 @@
-/* Shared styles for every page. Change colours and fonts here only. */
+/* SHARED STYLES for every page. Colours and fonts live in the variables just below. */
 :root {
   --green: #2e7d32;
   --green-dark: #1b5e20;
@@ -72,3 +72,32 @@ main {
   color: var(--muted);
   text-align: center;
 }
+
+/* =========================================================
+   ▲▲▲ EVERYTHING ABOVE IS SHARED. DO NOT EDIT. ▲▲▲
+   Changing it changes every page. Ask the team first.
+
+   ▼▼▼ PAGE STYLES BELOW ▼▼▼
+   Only write in YOUR page's section.
+   Start every rule with your page's class so it can't
+   affect anyone else's page. For example:
+     .page-flea-market h2 { color: var(--green); }
+   ========================================================= */
+
+/* ---------- HOME (index.html) ---------- */
+
+
+/* ---------- STUDENT FLEA MARKET (flea-market.html) ---------- */
+
+
+/* ---------- RECYCLING GUIDE (recycling-guide.html) ---------- */
+
+
+/* ---------- E-WASTE (e-waste.html) ---------- */
+
+
+/* ---------- RESOURCES (resources.html) ---------- */
+
+
+/* ---------- ABOUT / CONTACT (about.html) ---------- */
+
