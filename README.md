@@ -2,8 +2,7 @@
 
 A website for MMU students to learn about recycling and e-waste, and to sell, exchange or give away unwanted items.
 
-**Live site:** https://YOUR-USERNAME.github.io/e-cycle-mmu/ (replace with the real link)
-**Deadline:** 25 December 2026. Code freeze: 22 December.
+**Live site:** https://kiyolin67.github.io/e-cycle-mmu/
 
 ## New here? Where do I write my code?
 
@@ -22,8 +21,8 @@ Not sure? Ask the testing & integration developer before editing a shared part.
 | Home, navigation, layout | `index.html`, `css/style.css` | Frontend developer 1 |
 | Student Flea Market | `flea-market.html` | Frontend developer 2 |
 | Listing storage | `js/` | Database/backend developer |
-| Recycling Guide, E-Waste, Resources | `recycling-guide.html`, `e-waste.html`, `resources.html` | (fill in) |
-| About / Contact | `about.html` | (fill in) |
+| Recycling Guide, E-Waste, Resources | `recycling-guide.html`, `e-waste.html`, `resources.html` | Technical coordinator |
+| About / Contact | `about.html` | Technical coordinator |
 | Testing, merging, deployment | whole repo | Testing & integration developer |
 
 ## Folder rules
