@@ -35,7 +35,7 @@
   <main>
     <!-- =====================================================
          ▼▼▼ YOUR WORK STARTS HERE ▼▼▼
-         Page owner: ______  (write your name here)
+         Page owner: Eng Kai Hin  (write your name here)
 
          1. Replace the heading and paragraph below with your content.
          2. Only edit between START and END on this page.
@@ -52,6 +52,50 @@
 
     <h1>Student Flea Market</h1>
     <p>Sell, exchange or give away unwanted items.</p>
+
+    <!-- Publish Form -->
+    <section class="listing-form-section">
+      <h2>Add an Item</h2>
+      <form id="listing-form">
+        <label>Item Name: <input type="text" id="item-name" required></label>
+        <label>Description: <textarea id="item-desc" required></textarea></label>
+        <label>Category:
+          <select id="item-category">
+            <option value="Electronics">Electronics</option>
+            <option value="Books">Books</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+        <label>Price (RM): <input type="number" id="item-price" min="0"></label>
+        <label>Condition:
+          <select id="item-condition">
+            <option value="New">New</option>
+            <option value="Like New">Like New</option>
+            <option value="Used">Used</option>
+          </select>
+        </label>
+        <label>Listing Type:
+          <select id="item-type">
+            <option value="sell">Sell</option>
+            <option value="exchange">Exchange</option>
+            <option value="giveaway">Give Away</option>
+          </select>
+        </label>
+        <label>Image URL (optional): <input type="text" id="item-image" placeholder="images/item.jpg"></label>
+        <button type="submit">Add Listing</button>
+      </form>
+    </section>
+
+    <!-- List Display Area -->
+    <section class="listing-display-section">
+      <h2>Available Listings</h2>
+      <div id="listing-container"></div>
+    </section>
+
+    <!-- Import JS -->
+    <script src="js/flea-market.js"></script>
 
     <!-- ▲▲▲ YOUR WORK ENDS HERE ▲▲▲ -->
   </main>
