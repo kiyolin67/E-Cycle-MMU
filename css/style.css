@@ -137,9 +137,11 @@ main {
 
 .page-flea-market .card img {
   width: 100%;
-  height: 180px;
-  object-fit: cover;
-  background-color: #eee;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  object-position: center;
+  background-color: #fff;
+  display: block;
 }
 
 .page-flea-market .card-body {
