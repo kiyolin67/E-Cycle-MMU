@@ -88,7 +88,119 @@ main {
 
 
 /* ---------- STUDENT FLEA MARKET (flea-market.html) ---------- */
+.page-flea-market .market-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
 
+.page-flea-market .btn-primary {
+  background-color: #2e7d32;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.page-flea-market .filter-bar {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.page-flea-market .filter-bar input,
+.page-flea-market .filter-bar select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.page-flea-market .item-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.page-flea-market .card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-flea-market .card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background-color: #eee;
+}
+
+.page-flea-market .card-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.page-flea-market .badges {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.page-flea-market .badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+}
+
+.page-flea-market .status-available {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.page-flea-market .type-tag {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.page-flea-market .card-price {
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 0.3rem 0;
+}
+
+.page-flea-market .card-desc {
+  font-size: 0.9rem;
+  color: #555;
+  flex-grow: 1;
+}
+
+.page-flea-market .card-meta {
+  font-size: 0.82rem;
+  color: #666;
+  border-top: 1px solid #eee;
+  padding-top: 0.5rem;
+  margin: 0.8rem 0;
+}
+
+.page-flea-market .btn-outline {
+  text-align: center;
+  padding: 0.5rem;
+  border: 1px solid #2e7d32;
+  color: #2e7d32;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
 
 /* ---------- RECYCLING GUIDE (recycling-guide.html) ---------- */
 
