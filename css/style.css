@@ -824,3 +824,65 @@ main {
   }
 }
 
+/* ==========================================
+   FLEA MARKET - Backend/JS Card Actions Supplement
+   ========================================== */
+
+.page-flea-market .card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.page-flea-market .card-actions select {
+  flex: 1 1 auto;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+
+.page-flea-market .card-actions .btn-outline {
+  padding: 6px 12px;
+  border: 1px solid #d9534f;
+  border-radius: 6px;
+  background: #fff;
+  color: #d9534f;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.page-flea-market .card-actions .btn-outline:hover {
+  background: #d9534f;
+  color: #fff;
+}
+
+.page-flea-market .empty-msg {
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
+
+/* Optional: status badge colors */
+.page-flea-market .status-available {
+  background: #e6f4ea;
+  color: #1e7e34;
+}
+
+.page-flea-market .status-sold {
+  background: #fdecea;
+  color: #c62828;
+}
+
+.page-flea-market .status-exchanged {
+  background: #e8f0fe;
+  color: #1a73e8;
+}
+
+.page-flea-market .status-given-away {
+  background: #fff4e5;
+  color: #b26a00;
+}
