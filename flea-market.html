@@ -58,15 +58,18 @@
       <a href="#create-listing" class="btn-primary">+ Create Listing</a>
     </section>
 
+    <!-- Filter bar with IDs for JS search/filter -->
     <section class="filter-bar">
-      <input type="text" placeholder="Search items (e.g., Calculator, Lamp)..." />
-      <select>
+      <input type="text" id="search-input" placeholder="Search items (e.g., Calculator, Lamp)..." />
+      <select id="filter-category">
         <option value="all">All Categories</option>
-        <option value="electronics">Electronics</option>
-        <option value="books">Books & Notes</option>
-        <option value="others">Others</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Books">Books</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Other">Other</option>
       </select>
-      <select>
+      <select id="filter-type">
         <option value="all">All Types</option>
         <option value="sell">Sell</option>
         <option value="exchange">Exchange</option>
