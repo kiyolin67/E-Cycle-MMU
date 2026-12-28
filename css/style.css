@@ -204,6 +204,82 @@ main {
   font-weight: bold;
 }
 
+.page-flea-market,
+.page-flea-market main,
+.page-flea-market .item-grid {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .page-flea-market .market-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .page-flea-market .filter-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .page-flea-market .filter-bar input,
+  .page-flea-market .filter-bar select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .page-flea-market .item-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+
+.page-flea-market .listing-form-section {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.page-flea-market #listing-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.page-flea-market #listing-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.page-flea-market #listing-form input,
+.page-flea-market #listing-form select,
+.page-flea-market #listing-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+}
+
+.page-flea-market #listing-form button[type="submit"] {
+  grid-column: 1 / -1;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .page-flea-market #listing-form {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ---------- RECYCLING GUIDE (recycling-guide.html) ---------- */
 
 
