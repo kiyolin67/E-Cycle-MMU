@@ -2,7 +2,7 @@
 
 A website for MMU students to learn about recycling and e-waste, and to sell, exchange or give away unwanted items.
 
-**Live site:** https://kiyolin67.github.io/e-cycle-mmu/
+**Live site:** (https://kiyolin67.github.io/E-Cycle-MMU/about.html)
 
 ## New here? Where do I write my code?
 
