@@ -86,6 +86,164 @@ main {
 
 /* ---------- HOME (index.html) ---------- */
 
+/* Welcome Section */
+.page-home .home-hero {
+    background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    text-align: center;
+    padding: 65px 30px;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.page-home .home-hero h1 {
+    color: var(--green-dark);
+    font-size: clamp(30px, 5vw, 44px);
+    margin-bottom: 20px;
+}
+
+.page-home .home-hero p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* Homepage Buttons */
+.page-home .home-button {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.page-home .home-button:hover {
+    background: var(--green-dark);
+}
+
+/* About Section */
+.page-home .home-about {
+    margin: 55px 0;
+}
+
+.page-home .home-about h2 {
+    color: var(--green-dark);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.page-home .home-about p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* Features Section */
+.page-home .home-features {
+    margin: 55px 0;
+}
+
+.page-home .home-features h2 {
+    color: var(--green-dark);
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Feature Cards Grid */
+.page-home .home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Individual Feature Cards */
+.page-home .home-card {
+    background: white;
+    border: 1px solid #e1eae2;
+    border-radius: 12px;
+    padding: 25px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.page-home .home-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.page-home .home-card h3 {
+    color: var(--green);
+    margin-top: 0;
+}
+
+.page-home .home-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.page-home .home-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--green-dark);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page-home .home-card a:hover {
+    text-decoration: underline;
+}
+
+/* Sustainability Message */
+.page-home .home-message {
+    background: var(--green-light);
+    padding: 45px 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 55px 0;
+}
+
+.page-home .home-message h2 {
+    color: var(--green-dark);
+    font-size: 28px;
+}
+
+.page-home .home-message p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* Tablet Responsive Layout */
+@media (max-width: 900px) {
+    .page-home .home-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 600px) {
+    .page-home .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-home .home-hero {
+        padding: 40px 20px;
+    }
+
+    .page-home .home-message {
+        padding: 30px 20px;
+    }
+
+    .page-home .home-about h2,
+    .page-home .home-features h2,
+    .page-home .home-message h2 {
+        font-size: 24px;
+    }
+}
 
 /* ---------- STUDENT FLEA MARKET (flea-market.html) ---------- */
 .page-flea-market .market-header {
